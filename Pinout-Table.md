@@ -1,7 +1,4 @@
-Pinout Table
-
-Pin Name
-Function
+# Pinout Table for Explore Labs ESP8266 WiFi Internet of Things (IoT) Breakout
 
 | Pin Name     | Function       |
 | :----------- |:-------------- |
@@ -35,3 +32,7 @@ Function
 |SD_DATA2|SPIHD, GPIO9, HSPI_HD|
 |SD_DATA3|SPIWP, GPIO10, HSPI_WP|
 |SD_CMD|SPICS0, GPIO11, UART1_RTS (U1RTS)|
+
+UTXD, CH_PD, RST, VCC, GND, GPIO2, GPIO0, URXD - These pins are also present on an ESP-01 module.
+DTR, TX, RX, VIN NC, GND - FTDI Cable Compatible pins.
+GPIO6, GPIO7, GPIO8, GPIO9, GPIO10 and GPIO11 - These pins are not available as they are connected to the SPI Flash Memory on the board.
