@@ -1,4 +1,4 @@
-# Pinout Table for Explore Labs ESP8266 WiFi Internet of Things (IoT) Breakout. [Link](http://www.explorelabs.com/explore-labs-esp8266-wifi-internet-of-things-iot-breakout).
+## Pinout Table for Explore Labs ESP8266 WiFi Internet of Things (IoT) Breakout. [Link](http://www.explorelabs.com/explore-labs-esp8266-wifi-internet-of-things-iot-breakout).
 
 | Pin Name     | Function       |
 | :----------- |:-------------- |
