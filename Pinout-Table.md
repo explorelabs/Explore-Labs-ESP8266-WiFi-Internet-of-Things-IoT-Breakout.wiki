@@ -16,7 +16,7 @@
 |RST|EXT_RSTB. External reset input signal (Low voltage level: Active). This pin is 3.3V only!|
 |5|GPIO5, CLK_RTC.|
 |4|GPIO4, CLK_XTAL.|
-|2|GPIO2, I2S)_WS, UART1_TXD (U1TXD), UART0_TXD (U0TXD). UART_Tx during Flash Programming|
+|2|GPIO2, I2SO_WS, UART1_TXD (U1TXD), UART0_TXD (U0TXD). UART_Tx during Flash Programming|
 |15|MTDO, I2SO_BCK, HSPI_CS, GPIO15, UART0_RTS (U0RTS)|
 |13|MTCK, I2SI_BCK, HSPID_MOSI, GPIO13, UART0_CTS (U0CTS)|
 |GND|Ground Connection.|
